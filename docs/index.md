@@ -4,13 +4,3 @@
 
 <div id="slide-config" data-type="start" data-next="../intro/"> </div>
 
-Columbia Climate School Research Seminar Series
-
-December 4, 2026
-
-Daniel Osgood 
-
-daniel.osgood@columbia.edu
-
-National Center for Disaster Preparedness
-

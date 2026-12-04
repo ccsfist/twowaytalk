@@ -15,6 +15,6 @@ Index insurance has struggled to get it right
 
 - Totally different solutions are needed depending on farmer flexibility!
 
-- The satellite, analysis and machine learning do not know what the farmers can and cannot do. Only the farmers know that
+- The satellite, analysis and machine learning do not know what the farmers can and cannot do. Only the farmers know that!
 
 <div id="slide-config" data-type="start" data-next="../insuranceexamples/"> </div>

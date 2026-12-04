@@ -1,10 +1,6 @@
 # Disaster Coordination and Communication with Large Numbers of Decisionmakers: Practice to Research
 
-<img src="../HoopaFireDepartment.jpg" alt="Hoopa Fire" style="height:300px;">
-<img src="../Zambiacrowdmapsmall.png" alt="Zambia Crowdsourcing" style="height:300px;">
-<img src="../MadaMet.png" alt="Madagascar Met Office" style="height:300px;">
-
-<img src="../ZambiaCrowdTree.png" alt="Zambia Crowd Tree" style="width:1000px;">
+<img src="../GamesInsuranceAA.png" alt="Disaster Coordination" style="width:1000px;">
 
 - As disasters become more severe and frequent, vulnerable communities require advances in disaster preparedness and response communication systems. 
 
