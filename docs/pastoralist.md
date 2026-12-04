@@ -1,6 +1,7 @@
 # IKON Game: Pastoralist Lessons
 
-![](pastoralists.jpg)
+![](PastoralistsCombined.png)
+
 
 - WENDOUFI pastoralist game in codesign stages for NASA/USAID SERVIR (unfortunately cancelled)
 
@@ -10,14 +11,15 @@
 
 - Pastoralists must coordinate to prevent congestion.
 
+- Was USAID funded.  Project stopped.
+
 ## Try it yourself:
 
 **Send “noki sn” to +1 (646) 217-0881**
 
-**\#bye to escape**
+**#bye to escape**
 
 **English: “noki senegal english"**
 
 
 
-![](pastoralisttank.jpg)
