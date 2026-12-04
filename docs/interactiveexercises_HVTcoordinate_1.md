@@ -1,4 +1,4 @@
-# Exercise 4: HVTcoordinate--Coordinating resources before and during disasters
+# Coordinating resources before and during disasters
 
 For this illustration, we examine the setup of and needs for resources at three shelter facilities, with people role playing different roles.  This could also be set up with non-hypothetical roles, locations and needs, informed by experts, reports, and community exercises like the ones we have already explored.
 
@@ -27,9 +27,5 @@ To end the activity at any time send **#bye**
 - Are there chances it could get worse if you dont update the communication?
 
 - How might you use versions of this before, during a disaster?
-
-Note, the locations in the game are drawn as hypothetical points from the below map of locations mentioned in Hoopa Valley Emergency Protocol Documents.  What locations would be most appropriate for a real world implimentation?
-
-<iframe src="https://ccsfist.github.io/hoopavalley/ReportMentionedLocations.html" width="100%" height="600" style="border:none;"></iframe>
 
 <div id="slide-config" data-type="start" data-next="../interactiveexercises_HVTcoordinate_2/"> </div>

@@ -1,4 +1,4 @@
-site_name: Two-Way Talk
+site_name: Disaster Coordination and Communication with Large Numbers of Decisionmakers Practice to Research
 
 theme:
   name: material
@@ -11,18 +11,32 @@ theme:
     - navigation.footer
 
 nav:
-- 'index.md' 
-- 'thecommunicationshift.md'
-- 'interactiveexercises.md'
-- 'interactiveexercises_HVTstorm_1.md'
-- 'interactiveexercises_HVTstorm_2.md'
-- 'interactiveexercises_HVTalert_1.md'
-- 'interactiveexercises_HVTalert_2.md'
-- 'interactiveexercises_HVTsafe_1.md'
-- 'interactiveexercises_HVTsafe_2.md'
+- 'index.md'
+- 'intro.md'
+- 'FinancialInstruments.md' 
+- 'insurance.md'
+- 'insuranceexamples.md'
+- 'anticipatoryaction.md'
+- 'anticipatoryexamples.md'
+- 'possibilities2responsibilities.md'
+- 'researchfindings.md'
+- 'DisasterCoordination.md'
+- 'particularly.md'
+- 'gamification.md'
+- 'colombia.md'
+- 'lessons.md'
+- 'pastoralist.md'
+#- 'thecommunicationshift.md'
+#- 'interactiveexercises.md'
+#- 'interactiveexercises_HVTstorm_1.md'
+#- 'interactiveexercises_HVTstorm_2.md'
+#- 'interactiveexercises_HVTalert_1.md'
+#- 'interactiveexercises_HVTalert_2.md'
+#- 'interactiveexercises_HVTsafe_1.md'
+#- 'interactiveexercises_HVTsafe_2.md'
 - 'interactiveexercises_HVTcoordinate_1.md'
 - 'interactiveexercises_HVTcoordinate_2.md'
-- 'hoopavalleynetwork.md'
+#- 'hoopavalleynetwork.md'
 
 plugins:
   - search
