@@ -13,13 +13,13 @@
 
 - Was USAID funded.  Project stopped.
 
-## Try it yourself:
+<!-- ## Try it yourself:
 
 **Send “noki sn” to +1 (646) 217-0881**
 
 **#bye to escape**
 
-**English: “noki senegal english"**
+**English: “noki senegal english"** -->
 
 
 
