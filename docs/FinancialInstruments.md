@@ -1,7 +1,5 @@
 # Financial Instruments at NCDP
 
-
-
 - I am the head of the Financial Instruments in the National Center For Disaster Preparedness (and am affiliated with the International Research Institute for Climate and Society) in the Climate School at Columbia University.
 
 - The Financial Instruments have been involved since the early days of index insurance in the early 2000s playing a meaningful role in scaling index insurance from a few thousand people in a handful of pilots to millions and millions and have helped create and scale forecast based anticipatory action, being directly involved in trigger systems releasing millions of dollars of funds to millions of people.  We are working on two way communications for disasters in the United States as well.
