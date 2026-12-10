@@ -1,5 +1,7 @@
 # Disaster Coordination and Communication with Large Numbers of Decisionmakers: Practice to Research
 
+<!-- slide-horizontal -->
+
 <img src="../GamesInsuranceAA.png" alt="Disaster Coordination" style="width:1000px;">
 
 - As disasters become more severe and frequent, vulnerable communities require advances in disaster preparedness and response communication systems. 

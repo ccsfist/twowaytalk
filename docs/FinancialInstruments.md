@@ -1,5 +1,6 @@
 # Financial Instruments at NCDP
 
+<!-- slide-horizontal -->
 
 <img src="../FinancialInstrumentsWorld.png" alt="FinancialInstruments" style="width:1000px;">
 

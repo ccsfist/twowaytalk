@@ -4,7 +4,7 @@ For this illustration, we examine the setup of and needs for resources at three 
 
 To start the activity, send by text or WhatsApp to
 
-## **HVTcoordinate** by text or WhatsApp to **+1 (646) 217-0881**
+## **Coordinate** by text or WhatsApp to **+1 (646) 217-0881**
 
 To end the activity at any time send **#bye**
 
