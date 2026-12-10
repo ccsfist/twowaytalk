@@ -2,15 +2,11 @@
 
 <img src="../WomanandChild.png" alt="Woman and Child" style="width:300px;">
 
-- Was characterized by “disappointing demand”
-
-- We used to focus on making things happen
+- Was characterized by “disappointing demand”- needed adoption
 
 - Now many projects have many millions of farmers, covering entire nations
 
 - No “truth,” only multiple unreliable sources, competing voices
-
-- Lots of resources being triggered—but do they help or hurt the farmers/countries
 
 - We have the potential for real damage and exploitation from the disaster triggers, actions, insurance.
 

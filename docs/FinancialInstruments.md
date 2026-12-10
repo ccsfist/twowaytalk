@@ -1,8 +1,6 @@
 # Financial Instruments at NCDP
 
-<!-- slide-horizontal -->
 
-<img src="../FinancialInstrumentsWorld.png" alt="FinancialInstruments" style="width:1000px;">
 
 - I am the head of the Financial Instruments in the National Center For Disaster Preparedness (and am affiliated with the International Research Institute for Climate and Society) in the Climate School at Columbia University.
 
@@ -14,5 +12,4 @@
 
 - The work I will present today includes partners and funders we work closely with, including with Data, Agents, and Processes Lab (DAPLab), NSF Grant #2103794, Twilio.org, the World Food Program, and many others.
 
-
-<div id="slide-config" data-type="start" data-next="../insurance/"> </div>
+<div id="slide-config" data-type="start" data-next="../financialmap/"> </div>

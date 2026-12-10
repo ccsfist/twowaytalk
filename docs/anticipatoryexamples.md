@@ -18,6 +18,8 @@ Each potential action results in different consequences
 
 - If there is a disaster and the forecast misses it
 
+<!-- slide-break -->
+
 - Therefore metrics like correlation, or any skill score that depends on assumptions that these are the same will produce incorrect designs.
 
 The process is therefore a complex, science informed negotiation
